@@ -124,19 +124,7 @@ const projects: Project[] = [
     client: 'Private Residence',
     area: '70 sqm Combined',
   },
-  {
-    id: 'studio-apartment',
-    title: 'Studio Apartment — Open Kitchen & Bedroom',
-    category: 'Residential',
-    description: 'Modern industrial studio apartment featuring an open kitchen with matte white cabinetry, a black granite island, and a glass partition separating the sleeping area.',
-    details: 'This studio apartment design embraces modern industrial aesthetics with minimalist influences. The open kitchen features matte white cabinetry with a black polished granite/quartz island countertop and gas cooktop, complemented by black metal pendant lights. The sleeping area is defined by an emerald green accent wall, separated from the kitchen by a glass partition with black metal frame. The exposed concrete walls, large grid-patterned windows, and herringbone wood flooring create an authentic industrial atmosphere, while brass table lamps add warmth and sophistication.',
-    tools: ['3D Max', 'Corona Renderer'],
-    images: ['/images/studio-apartment.jpg'],
-    year: '2024',
-    location: 'Damascus, Syria',
-    client: 'Private Residence',
-    area: '35 sqm Studio',
-  },
+  
 
   // ─── 3D Residential Floor Plans ─────────────────────────────
   {
